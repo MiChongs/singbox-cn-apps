@@ -30,6 +30,18 @@ def verify():
     for section in ["dns", "route"]:
         assert config[section]["rules"][0]["rule_set"] == tags
     with tempfile.TemporaryDirectory() as temp:
+        dns = json.loads((ROOT / "qqmusic-dns.example.json").read_text(encoding="utf-8"))
+        extra = dns["route"]["rule_set"][0]
+        assert extra["type"] == "remote" and extra["format"] == "source"
+        assert extra["tag"] == dns["dns"]["rules"][0]["rules"][0]["rule_set"]
+        path = ROOT / "rules" / "qqmusic-dns.json"
+        assert extra["url"] == BASE + path.name
+        run("compile", path, "-o", Path(temp) / "dns.srs")
+        for host in ["snowflake.qq.com", "oth.eve.mdt.qq.com"]:
+            assert run("match", path, host)
+        for host in ["y.qq.com", "u.y.qq.com", "login1.music.qq.com", "x.snowflake.qq.com"]:
+            assert not run("match", path, host)
+        print("qqmusic-dns OK")
         for source in sources:
             tag = source["tag"]
             path = ROOT / "rules" / (tag + ".json")

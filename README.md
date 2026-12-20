@@ -29,3 +29,7 @@ python verify.py
 ```
 
 可以用环境变量 `SING_BOX` 指定内核路径。测试会编译全部规则，核对示例引用，并检查域名匹配和误匹配。只需提交 JSON 源文件，无需发布二进制文件。
+
+## 可选的 Windows 登录延迟处理
+
+如果 Windows 对被拦截的 QQ 音乐启动域名反复等待 DNS 超时，且已有名为 `Ads_AWAvenue` 的远程广告规则集，可合并 [DNS 示例](qqmusic-dns.example.json)。将其中的远程源追加到 `route.rule_set`，将 DNS 规则放在原广告拦截之前。仅当 [精确域名列表](rules/qqmusic-dns.json) 和广告规则同时命中时，才对 A 查询返回 `0.0.0.0`。保持原路由拦截，不会放行这些请求。共享域名的处理也适用于其他应用对同一域名的查询。

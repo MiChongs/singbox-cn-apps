@@ -1,0 +1,38 @@
+{
+  "dns": {
+    "rules": [
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          {
+            "rule_set": "qqmusic-dns"
+          },
+          {
+            "rule_set": "Ads_AWAvenue"
+          },
+          {
+            "query_type": "A"
+          }
+        ],
+        "action": "predefined",
+        "rcode": "NOERROR",
+        "answer": [
+          "*. 60 IN A 0.0.0.0"
+        ]
+      }
+    ]
+  },
+  "route": {
+    "rule_set": [
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "qqmusic-dns",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/qqmusic-dns.json",
+        "path": "./rule_provider/qqmusic-dns.json",
+        "update_interval": "1d"
+      }
+    ]
+  }
+}

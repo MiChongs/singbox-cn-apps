@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "snowflake.qq.com",
+        "oth.eve.mdt.qq.com",
+        "stat.y.qq.com",
+        "monitor.music.qq.com",
+        "tmead.y.qq.com",
+        "tmeadcomm.y.qq.com"
+      ]
+    }
+  ]
+}

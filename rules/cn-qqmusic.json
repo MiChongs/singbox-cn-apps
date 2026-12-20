@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "QQMusic.exe",
+        "QQMusicAgent.exe",
+        "QQMusicExternal.exe",
+        "QQMusicService.exe",
+        "QQMusicSvr.exe",
+        "QQMusicUp.exe",
+        "qmbrowser.exe",
+        "QMWeiyun.exe",
+        "QMDesktopAnimation.exe",
+        "DesktopDynamicLyric.exe"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "y.qq.com",
+        "music.qq.com",
+        "qqmusic.qq.com",
+        "music.tc.qq.com",
+        "qqmusic.tc.qq.com",
+        "aqqmusic.tc.qq.com",
+        "qq-music.qq.com",
+        "qqmusic.qbar.qq.com",
+        "y.gtimg.cn"
+      ]
+    }
+  ]
+}

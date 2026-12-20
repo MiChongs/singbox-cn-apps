@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "QQ.exe",
+        "QQEX.exe",
+        "QQKit.exe",
+        "QQProtect.exe",
+        "QQExternal.exe",
+        "QQApp.exe",
+        "QQScLauncher.exe",
+        "QQScreenshot.exe",
+        "qremoting_svc.exe",
+        "qremoting_worker.exe"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "im.qq.com",
+        "imqq.com",
+        "qqnt.qq.com",
+        "nt.qq.com",
+        "connect.qq.com",
+        "qun.qq.com",
+        "qzone.qq.com",
+        "qzone.com",
+        "ptlogin2.qq.com",
+        "gchat.qpic.cn",
+        "c2cpicdw.qpic.cn",
+        "q1.qlogo.cn",
+        "q2.qlogo.cn",
+        "q4.qlogo.cn",
+        "file.qq.com"
+      ]
+    }
+  ]
+}

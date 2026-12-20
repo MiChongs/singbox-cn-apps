@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "WeChat.exe",
+        "Weixin.exe",
+        "WeixinExt.exe",
+        "WeixinUpdate.exe",
+        "WeChatAppEx.exe",
+        "WeChatApp.exe",
+        "WeChatPlayer.exe",
+        "WeChatUtility.exe",
+        "WeChatOCR.exe",
+        "WeChatUpdate.exe"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "weixin.qq.com",
+        "wechat.com",
+        "weixin.com",
+        "servicewechat.com",
+        "wx.qq.com",
+        "wx2.qq.com",
+        "wx8.qq.com",
+        "wx.qlogo.cn",
+        "wx.qpic.cn",
+        "mmbiz.qpic.cn",
+        "mmsns.qpic.cn"
+      ]
+    }
+  ]
+}

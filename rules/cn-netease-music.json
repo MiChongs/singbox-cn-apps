@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "cloudmusic.exe",
+        "cloudmusic_reporter.exe",
+        "cloudmusic_helper.exe",
+        "cloudmusic_util.exe",
+        "cloudmusic_proxy.exe",
+        "CloudMusic.exe",
+        "CloudMusicService.exe"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "music.163.com",
+        "music.126.net"
+      ]
+    }
+  ]
+}

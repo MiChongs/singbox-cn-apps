@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "GameViewer.exe",
+        "GameViewerService.exe",
+        "GameViewerServer.exe",
+        "GameViewerLauncher.exe",
+        "GameViewerHealthd.exe",
+        "uuyc-cli.exe",
+        "uuyc-mux.exe"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "uuyc.163.com",
+        "yc.uu.163.com",
+        "nrd.nie.163.com",
+        "uuyc.webapp.163.com",
+        "uuyc-aide-customer.webapp.163.com",
+        "nrd-ugc.fp.ps.netease.com"
+      ]
+    }
+  ]
+}

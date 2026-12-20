@@ -1,0 +1,73 @@
+{
+  "dns": {
+    "rules": [
+      {
+        "rule_set": [
+          "cn-qqmusic",
+          "cn-uu-remote",
+          "cn-qq",
+          "cn-wechat",
+          "cn-netease-music"
+        ],
+        "server": "dns_direct"
+      }
+    ]
+  },
+  "route": {
+    "find_process": true,
+    "rules": [
+      {
+        "rule_set": [
+          "cn-qqmusic",
+          "cn-uu-remote",
+          "cn-qq",
+          "cn-wechat",
+          "cn-netease-music"
+        ],
+        "outbound": "🇨🇳 CN"
+      }
+    ],
+    "rule_set": [
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "cn-qqmusic",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/cn-qqmusic.json",
+        "path": "./rule_provider/cn-qqmusic.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "cn-uu-remote",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/cn-uu-remote.json",
+        "path": "./rule_provider/cn-uu-remote.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "cn-qq",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/cn-qq.json",
+        "path": "./rule_provider/cn-qq.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "cn-wechat",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/cn-wechat.json",
+        "path": "./rule_provider/cn-wechat.json",
+        "update_interval": "1d"
+      },
+      {
+        "type": "remote",
+        "format": "source",
+        "tag": "cn-netease-music",
+        "url": "https://raw.githubusercontent.com/MiChongs/singbox-cn-apps/main/rules/cn-netease-music.json",
+        "path": "./rule_provider/cn-netease-music.json",
+        "update_interval": "1d"
+      }
+    ]
+  }
+}
